@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Bites - Food Delivery</title>
+    <link rel="stylesheet" href="yuva.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Delicious Bites</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#" id="cart-icon">🛒 <span id="cart-count">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>Your Favorite Meals, Delivered Fresh!</h2>
+            <p>Order now and satisfy your cravings.</p>
+            <a href="#menu" class="btn">View Menu</a>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2>Our Delicious Menu</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <h3>Classic Burger</h3>
+                    <p>Juicy beef patty, fresh lettuce, tomato, and special sauce.</p>
+                    <span class="price">$12.99</span>
+                    <button class="add-to-cart-btn" data-item-name="Classic Burger" data-item-price="12.99">Add to Cart</button>
+                    
+                </div>
+                <div class="menu-item">
+                    <h3>Veggie Pizza</h3>
+                    <p>Fresh vegetables, mozzarella cheese, and our homemade tomato sauce.</p>
+                    <span class="price">$15.50</span>
+                    <button class="add-to-cart-btn" data-item-name="Veggie Pizza" data-item-price="15.50">Add to Cart</button>
+                    
+                </div>
+                <div class="menu-item">
+                    <h3>Caesar Salad</h3>
+                    <p>Crisp romaine lettuce, croutons, parmesan cheese, and Caesar dressing.</p>
+                    <span class="price">$9.75</span>
+                    <button class="add-to-cart-btn" data-item-name="Caesar Salad" data-item-price="9.75">Add to Cart</button>
+                    
+                </div>
+                <div class="menu-item">
+                    <h3>Spaghetti Bolognese</h3>
+                    <p>Rich meat sauce with al dente spaghetti, topped with parmesan.</p>
+                    <span class="price">$14.00</span>
+                    <button class="add-to-cart-btn" data-item-name="Spaghetti Bolognese" data-item-price="14.00">Add to Cart</button>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>Delicious Bites is dedicated to bringing you the freshest and most delicious meals right to your doorstep. We use only the finest ingredients to ensure a delightful culinary experience every time.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>Have questions or feedback? Reach out to us!</p>
+            <form>
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+                <textarea placeholder="Your Message"></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Delicious Bites. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Your Cart</h2>
+            <ul id="cart-items">
+                <!-- Cart items will be added here by JavaScript -->
+            </ul>
+            <p>Total: $<span id="cart-total">0.00</span></p>
+            <button class="btn">Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
